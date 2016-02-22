@@ -59,7 +59,8 @@
 
 ### What a github Webhook looks like:
 - If you are testing the api with a tool like [postman](https://www.getpostman.com/), you will want to properly replicate the important payload information the api receives from Github.
-- To save time, you can import and [Postman collection here](https://raw.githubusercontent.com/wiki/istrategylabs/franklin-api/franklin.json.postman_collection).
+- To save time, you can import a [Postman collection here](https://raw.githubusercontent.com/wiki/istrategylabs/franklin-api/franklin.json.postman_collection). (Current as of 02/22/2016)
+- For debugging the Github api, you can import a [Postman collection here](https://raw.githubusercontent.com/wiki/istrategylabs/franklin-api/Github_API.json.postman_collection). (Current as of 02/22/2016)
 - Headers: "X-Github-Event": "push" and "Content-Type": "application/json"
 - Body: 
 
